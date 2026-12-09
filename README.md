@@ -28,6 +28,8 @@ Fix each one and write in `WHY.md` **what caused it**.
 4. `viewer@acme.test` sees platform tickets in Quick search (visible once login works).
 5. Security flagged the prototype's API token handling, and the sidebar badge always shows "–".
 
+🎥 **See them happen:** [`part-a-bugs-candidate.mp4`](./part-a-bugs-candidate.mp4) (about 4 min) reproduces each bug in the running starter. It shows the steps and symptoms only; finding the cause is up to you.
+
 ## Part B — Authentication (60 min)
 
 Login must work for server rendering, Server Actions and client-side fetches.
